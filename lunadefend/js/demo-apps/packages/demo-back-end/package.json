@@ -43,7 +43,7 @@
     "sqlite": "^4.0.23",
     "sqlite-tag": "^1.1.0",
     "sqlite3": "^5.0.2",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.1"
   },
   "devDependencies": {
     "@types/body-parser": "^1.19.0",
@@ -69,7 +69,7 @@
     "eslint-plugin-promise": "^5.2.0",
     "eslint-plugin-react": "^7.23.2",
     "nodemon": "^2.0.7",
-    "pm2": "^4.0.1",
+    "pm2": "^7.0.3",
     "prettier": "^2.5.0",
     "ts-node": "^10.2.1",
     "ts-node-dev": "^1.1.8",

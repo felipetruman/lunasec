@@ -21,7 +21,7 @@
     "@types/jest": "^29.4.0",
     "@types/node": "^14.0.0",
     "aws-cdk": "2.60.0",
-    "aws-cdk-lib": "2.60.0",
+    "aws-cdk-lib": "2.246.0",
     "aws-sdk": "^2.1209.0",
     "constructs": "~10.1.221",
     "jest": "^29.4.1",
