@@ -36,7 +36,7 @@
     "express-openapi-validator": "^4.12.15",
     "jose": "3.12.3",
     "js-yaml": "^4.1.0",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   },
   "optionalDependencies": {
     "body-parser": ">=1.0.0",
